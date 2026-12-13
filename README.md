@@ -101,7 +101,7 @@ uv run --with pillow cursor\make_glass.py <src> <dst> --opacity 0.6 --install
 <WindhawkBlur BlurAmount="4" TintColor="#A6202020" TintSaturation="1.3"/>
 ```
 
-`TintColor` 的格式是 `#AARRGGBB`，`A6` 表示 65% 不透明，所以这是一层 65% 的 `#202020`。模糊只有 4，后面窗口的形状还看得出来；着色压得深，白字在浅色窗口上面也读得清。外面再加一圈 1 像素的描边，顶部 `#8FFFFFFF`，往下 3 像素过渡到 `#33FFFFFF`。
+`TintColor` 的格式是 `#AARRGGBB`，`A6` 表示 65% 不透明，所以这是一层 65% 的 `#202020`。模糊只有 4，后面窗口的形状还在；着色压深，白字在浅色窗口上面也能看清。外面再加一圈 1 像素的描边，顶部 `#8FFFFFFF`，往下 3 像素过渡到 `#33FFFFFF`。
 
 ![玻璃的四层，以及前后三版的对比](figures/glass-recipe.png)
 
