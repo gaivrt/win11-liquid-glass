@@ -44,6 +44,7 @@
                   "TaskbarLabelsMode": 0, "ExcludeSystemButtonsMode": 0 }
   },
   "windows-11-start-menu-styler": {
+    "settings": { "webContentCustomJs": "if(!window.whGlassDark){window.whGlassDark=1;const f=()=>document.querySelectorAll('.lightTheme').forEach(e=>{e.classList.remove('lightTheme');e.classList.add('darkTheme')});f();new MutationObserver(f).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['class']})}" },
     "theme": "",
     "styleConstants": [
       "Glass=<WindhawkBlur BlurAmount=\"4\" TintColor=\"#A6202020\" TintSaturation=\"1.3\"/>",
@@ -52,6 +53,9 @@
     "controlStyles": [
       { "target": "Border#AcrylicBorder", "styles": ["Background:=$Glass", "BorderBrush:=$Rim", "BorderThickness=1", "CornerRadius=28"] },
       { "target": "Border#AcrylicOverlay", "styles": ["Background=Transparent", "BorderThickness=0", "CornerRadius=0,0,28,28"] },
+      { "target": "Border#AppBorder, Border#AccentAppBorder", "styles": ["Background:=$Glass", "BorderBrush:=$Rim", "BorderThickness=1", "CornerRadius=28"] },
+      { "target": "Border#LayerBorder, Border#AccentLayerBorder", "styles": ["Visibility=Collapsed"] },
+      { "target": "Border#dropshadow", "styles": ["CornerRadius=28"] },
       { "target": "Grid", "styles": ["RequestedTheme=2"] }
     ]
   },

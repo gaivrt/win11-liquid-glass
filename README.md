@@ -1,6 +1,6 @@
 # win11-liquid-glass
 
-用 [Windhawk](https://windhawk.net/) 把 Windows 11 的任务栏改成一条居中的 Dock，再把 Dock、托盘、开始菜单、通知中心、日历和快速设置统一成同一种深色玻璃。仓库里是全部配置、应用配置的脚本、一个让 Dock 两侧空白处点击穿透的小 mod，以及把光标调成半透明的脚本。
+用 [Windhawk](https://windhawk.net/) 把 Windows 11 的任务栏改成一条居中的 Dock，再把 Dock、托盘、开始菜单、搜索、通知中心、日历和快速设置统一成同一种深色玻璃。仓库里是全部配置、应用配置的脚本、一个让 Dock 两侧空白处点击穿透的小 mod，以及把光标调成半透明的脚本。
 
 ![开始菜单打开时的桌面](figures/overview.jpg)
 
@@ -21,7 +21,7 @@
 | Dock 和托盘的玻璃、形状、运行指示点 | `windows-11-taskbar-styler`，DockLike 主题加上 [glass.json](glass.json) 里的样式 |
 | 图标大小、Dock 高度 | `taskbar-icon-size` |
 | 悬停时图标放大 | `taskbar-dock-animation` |
-| 开始菜单 | `windows-11-start-menu-styler` |
+| 开始菜单、搜索 | `windows-11-start-menu-styler` |
 | 通知中心、日历、快速设置、弹出通知、右键菜单 | `windows-11-notification-center-styler` |
 | Dock 两侧空白处点击穿透 | [dock-click-through.wh.cpp](dock-click-through.wh.cpp)，本仓库自带 |
 | 半透明光标 | [cursor/make_glass.py](cursor/make_glass.py) |
@@ -129,7 +129,7 @@ reg export "HKLM\SOFTWARE\Windhawk\Engine\Mods" windhawk-mods-backup.reg
 - `Taskbar.TaskbarFrame` 的 `Margin=120,0,120,0`。DockLike 主题原本是左右各 250，在窄屏上图标会被折叠进“…”，所以我改小了。
 - `taskbar-icon-size` 的 `IconSize` 32、`TaskbarHeight` 70、`TaskbarButtonWidth` 52。
 - `DockTopGap=10` 和 `DockBottomGap=6`。任务栏高 70，减掉这两个数，Dock 本身高 54。
-- 圆角：Dock 20，托盘 19（托盘高 38），开始菜单和右侧面板 28。
+- 圆角：Dock 20，托盘 19（托盘高 38），开始菜单、搜索和右侧面板 28。
 - `taskbar-dock-animation` 的 `MaxScale` 125、`EffectRadius` 110、`SpacingFactor` 20。
 
 ## 已知问题和没做成的
@@ -140,6 +140,7 @@ reg export "HKLM\SOFTWARE\Windhawk\Engine\Mods" windhawk-mods-backup.reg
 - 文件资源管理器的窗口试过，没有保留。
 - 这些面板的文字被 `RequestedTheme=2` 固定成白色，系统切到浅色模式时也一样，因为玻璃本身是深色的。
 - 任务栏按钮闪烁提醒时的整块橙色底被去掉了，改成指示点位置的一条白色短横条。
+- 搜索框下面的内容是一个网页，颜色跟随系统主题，不受 `RequestedTheme=2` 控制。`glass.json` 里给 `windows-11-start-menu-styler` 写了一段 `webContentCustomJs`，把页面上的 `lightTheme` 换成 `darkTheme`，让它在浅色模式下也用深色样式。这段脚本只测过逻辑，没有在浅色模式下实际看过。
 - `install-mod.ps1` 不会写入 mod 自带的默认设置（Windhawk 界面安装时会写）。它在这里只用来装 `dock-click-through`，这个 mod 没有设置项，所以不受影响。
 
 ![只换样式时整条任务栏都在接点击，加上 mod 之后只剩 Dock 和托盘](figures/click-through.png)

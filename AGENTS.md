@@ -73,7 +73,7 @@ powershell -ExecutionPolicy Bypass -File .\apply.ps1; $LASTEXITCODE
 Get-ChildItem "C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status" | Select-Object -ExpandProperty Name
 ```
 
-然后请用户看一眼：任务栏是不是变成了居中的 Dock 加右侧的托盘药丸，图标有没有被折叠进“…”，开始菜单和通知中心是不是深色玻璃、白字。
+然后请用户看一眼：任务栏是不是变成了居中的 Dock 加右侧的托盘药丸，图标有没有被折叠进“…”，开始菜单、搜索和通知中心是不是深色玻璃、白字。
 
 ### 4. 安装点击穿透的 mod
 
