@@ -6,9 +6,9 @@
 
 ![通知中心和日历](figures/panels.jpg)
 
-上面两张是照着配置里的数值画出来的示意图，界面尺寸按 Windows 11 实测，壁纸是画的。下面这张是真机截图，更多截图在 [screenshots](screenshots)。
+上面两张是照着配置里的数值画出来的示意图，界面尺寸按 Windows 11 实测，壁纸是画的。下面这张是真机截图，拍的是中途的一版：形状和现在一样，图标后来又改小了，玻璃也换成了下文那个更深的配方。右边那块面板是我桌面上另一个小窗，不在本仓库里。更多截图在 [screenshots](screenshots)。
 
-![真机截图：Dock 和托盘](screenshots/03-dock-and-tray.jpg)
+![真机截图：Dock 和托盘，中途的一版](screenshots/03-dock-and-tray.jpg)
 
 如果你想让 agent（Claude Code 之类）替你在自己电脑上装，把这个仓库交给它，让它读 [AGENTS.md](AGENTS.md)。
 
