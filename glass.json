@@ -19,7 +19,7 @@
       { "target": "StackPanel#SystemTrayFrameGrid, Grid#SystemTrayFrameGrid",
         "styles": ["Height=38", "VerticalAlignment=Center", "Margin=8,4,8,0", "Padding=6,0,6,0", "CornerRadius=19", "BorderBrush:=$Rim", "BorderThickness=1", "BackgroundSizing=OuterBorderEdge"] },
       { "target": "Grid#IconPanel@RunningIndicatorStates > Rectangle#RunningIndicator, Taskbar.TaskListLabeledButtonPanel@RunningIndicatorStates > Rectangle#RunningIndicator",
-        "styles": ["Width=5", "Height=5", "RadiusX=2.5", "RadiusY=2.5", "Margin=0,0,0,2", "Fill=#B3FFFFFF", "Width@ActiveRunningIndicator=5", "Fill@ActiveRunningIndicator=#FFFFFFFF", "Width@RequestingAttentionRunningIndicator=16", "Fill@RequestingAttentionRunningIndicator=#FFFF9F0A"] },
+        "styles": ["Width=5", "Height=5", "RadiusX=2.5", "RadiusY=2.5", "Margin=0,0,0,2", "Fill=#B3FFFFFF", "Width@ActiveRunningIndicator=5", "Fill@ActiveRunningIndicator=#FFFFFFFF", "Width@RequestingAttentionRunningIndicator=16", "Fill@RequestingAttentionRunningIndicator=#FFFFFFFF"] },
       { "target": "Grid#IconPanel@CommonStates > Border#BackgroundElement, Taskbar.TaskListLabeledButtonPanel@CommonStates > Border#BackgroundElement",
         "styles": ["Background=Transparent", "BorderBrush=Transparent"] },
       { "target": "Taskbar.TaskListButtonPanel@CommonStates > Grid > Border#BackgroundElement, Taskbar.TaskListButtonPanel@CommonStates > Border#BackgroundElement",

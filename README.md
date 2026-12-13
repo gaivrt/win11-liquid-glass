@@ -139,7 +139,7 @@ reg export "HKLM\SOFTWARE\Windhawk\Engine\Mods" windhawk-mods-backup.reg
 - 没有边缘折射。`WindhawkBlur` 只能做模糊、着色和饱和度，所以这是深色玻璃，和 macOS 那种带折射的液态玻璃还有差距。
 - 文件资源管理器的窗口试过，没有保留。
 - 这些面板的文字被 `RequestedTheme=2` 固定成白色，系统切到浅色模式时也一样，因为玻璃本身是深色的。
-- 任务栏按钮闪烁提醒时的整块橙色底被去掉了，改成指示点位置的一条橙色短横条。
+- 任务栏按钮闪烁提醒时的整块橙色底被去掉了，改成指示点位置的一条白色短横条。
 - `install-mod.ps1` 不会写入 mod 自带的默认设置（Windhawk 界面安装时会写）。它在这里只用来装 `dock-click-through`，这个 mod 没有设置项，所以不受影响。
 
 ![只换样式时整条任务栏都在接点击，加上 mod 之后只剩 Dock 和托盘](figures/click-through.png)
