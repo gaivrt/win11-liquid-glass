@@ -140,6 +140,7 @@ reg export "HKLM\SOFTWARE\Windhawk\Engine\Mods" windhawk-mods-backup.reg
 - 文件资源管理器的窗口试过，没有保留。
 - 这些面板的文字被 `RequestedTheme=2` 固定成白色，系统切到浅色模式时也一样，因为玻璃本身是深色的。
 - 任务栏按钮闪烁提醒时的整块橙色底被去掉了，改成指示点位置的一条白色短横条。
+- 应用多到任务栏放不下时，系统会在最近使用的应用和「…」按钮旁边画分隔线，这几条线被隐藏了。
 - 搜索框下面的内容是一个网页，颜色跟随系统主题，不受 `RequestedTheme=2` 控制。`glass.json` 里给 `windows-11-start-menu-styler` 写了一段 `webContentCustomJs`，把页面上的 `lightTheme` 换成 `darkTheme`，让它在浅色模式下也用深色样式。这段脚本只测过逻辑，没有在浅色模式下实际看过。
 - `install-mod.ps1` 不会写入 mod 自带的默认设置（Windhawk 界面安装时会写）。它在这里只用来装 `dock-click-through`，这个 mod 没有设置项，所以不受影响。
 

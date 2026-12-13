@@ -27,6 +27,7 @@
       { "target": "Border#MultiWindowElement", "styles": ["Opacity=0"] },
       { "target": "Taskbar.TaskbarBackground#HoverFlyoutBackgroundControl > Grid > Rectangle#BackgroundFill", "styles": ["Fill:=$Glass"] },
       { "target": "Border#OverflowFlyoutBackgroundBorder", "styles": ["Background:=$Glass", "BorderBrush:=$Rim", "BorderThickness=1", "CornerRadius=20"] },
+      { "target": "Rectangle#MostRecentlyUsedDivider, Rectangle#LeftOverflowButtonDivider, Rectangle#RightOverflowButtonDivider", "styles": ["Visibility=Collapsed"] },
       { "target": "Grid", "styles": ["RequestedTheme=2"] },
       { "target": "TextBlock#TimeInnerTextBlock", "styles": ["Foreground=White"] },
       { "target": "TextBlock#DateInnerTextBlock", "styles": ["Foreground=White"] },
