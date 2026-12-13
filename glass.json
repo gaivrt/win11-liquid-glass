@@ -1,0 +1,80 @@
+{
+  "windows-11-taskbar-styler": {
+    "settings": { "clickThroughTaskbar": 0, "xamlDiagnosticsHandling": "alert" },
+    "theme": "DockLike",
+    "styleConstants": [
+      "Glass=<WindhawkBlur BlurAmount=\"4\" TintColor=\"#A6202020\" TintSaturation=\"1.3\"/>",
+      "Rim=<LinearGradientBrush MappingMode=\"Absolute\" StartPoint=\"0,0\" EndPoint=\"0,3\"><GradientStop Offset=\"0\" Color=\"#8FFFFFFF\"/><GradientStop Offset=\"1\" Color=\"#33FFFFFF\"/></LinearGradientBrush>",
+      "Glow=<LinearGradientBrush StartPoint=\"0.5,0\" EndPoint=\"0.5,1\"><GradientStop Offset=\"0\" Color=\"#1FFFFFFF\"/><GradientStop Offset=\"0.33\" Color=\"#00FFFFFF\"/><GradientStop Offset=\"0.67\" Color=\"#00FFFFFF\"/><GradientStop Offset=\"1\" Color=\"#1FFFFFFF\"/></LinearGradientBrush>",
+      "DockBackground=$Glass",
+      "DockTopGap=10",
+      "DockBottomGap=6"
+    ],
+    "controlStyles": [
+      { "target": "Taskbar.TaskbarFrame", "styles": ["Margin=120,0,120,0"] },
+      { "target": "Taskbar.TaskbarFrame > Grid#RootGrid > Taskbar.TaskbarBackground > Grid",
+        "styles": ["CornerRadius=20", "BorderBrush:=$Rim", "BorderThickness=1", "BackgroundSizing=OuterBorderEdge"] },
+      { "target": "Taskbar.TaskbarFrame > Grid#RootGrid > Taskbar.TaskbarBackground > Grid > Rectangle#BackgroundFill",
+        "styles": ["Visibility=Visible", "Fill:=$Glow", "RadiusX=19", "RadiusY=19"] },
+      { "target": "StackPanel#SystemTrayFrameGrid, Grid#SystemTrayFrameGrid",
+        "styles": ["Height=38", "VerticalAlignment=Center", "Margin=8,4,8,0", "Padding=6,0,6,0", "CornerRadius=19", "BorderBrush:=$Rim", "BorderThickness=1", "BackgroundSizing=OuterBorderEdge"] },
+      { "target": "Grid#IconPanel@RunningIndicatorStates > Rectangle#RunningIndicator, Taskbar.TaskListLabeledButtonPanel@RunningIndicatorStates > Rectangle#RunningIndicator",
+        "styles": ["Width=5", "Height=5", "RadiusX=2.5", "RadiusY=2.5", "Margin=0,0,0,2", "Fill=#B3FFFFFF", "Width@ActiveRunningIndicator=5", "Fill@ActiveRunningIndicator=#FFFFFFFF", "Width@RequestingAttentionRunningIndicator=16", "Fill@RequestingAttentionRunningIndicator=#FFFF9F0A"] },
+      { "target": "Grid#IconPanel@CommonStates > Border#BackgroundElement, Taskbar.TaskListLabeledButtonPanel@CommonStates > Border#BackgroundElement",
+        "styles": ["Background=Transparent", "BorderBrush=Transparent"] },
+      { "target": "Taskbar.TaskListButtonPanel@CommonStates > Grid > Border#BackgroundElement, Taskbar.TaskListButtonPanel@CommonStates > Border#BackgroundElement",
+        "styles": ["Background=Transparent", "BorderBrush=Transparent"] },
+      { "target": "Border#MultiWindowElement", "styles": ["Opacity=0"] },
+      { "target": "Taskbar.TaskbarBackground#HoverFlyoutBackgroundControl > Grid > Rectangle#BackgroundFill", "styles": ["Fill:=$Glass"] },
+      { "target": "Border#OverflowFlyoutBackgroundBorder", "styles": ["Background:=$Glass", "BorderBrush:=$Rim", "BorderThickness=1", "CornerRadius=20"] },
+      { "target": "Grid", "styles": ["RequestedTheme=2"] },
+      { "target": "TextBlock#TimeInnerTextBlock", "styles": ["Foreground=White"] },
+      { "target": "TextBlock#DateInnerTextBlock", "styles": ["Foreground=White"] },
+      { "target": "SystemTray.TextIconContent > Grid > SystemTray.AdaptiveTextBlock#Base > TextBlock", "styles": ["Foreground=White"] },
+      { "target": "Grid#IconPanel > TextBlock#LabelControl, Taskbar.TaskListLabeledButtonPanel > TextBlock#LabelControl", "styles": ["Foreground=White"] }
+    ]
+  },
+  "taskbar-icon-size": {
+    "settings": { "IconSize": 32, "TaskbarHeight": 70, "TaskbarButtonWidth": 52, "IconSizeSmall": 16, "TaskbarButtonWidthSmall": 32 }
+  },
+  "taskbar-dock-animation": {
+    "settings": { "MaxScale": 125, "EffectRadius": 110, "SpacingFactor": 20,
+                  "AnimationType": 0, "BounceDelay": 500, "FocusDuration": 150, "LerpSpeed": 60,
+                  "MirrorForTopTaskbar": 0, "DisableVerticalBounce": 0, "DisableBounce": 0,
+                  "TaskbarLabelsMode": 0, "ExcludeSystemButtonsMode": 0 }
+  },
+  "windows-11-start-menu-styler": {
+    "theme": "",
+    "styleConstants": [
+      "Glass=<WindhawkBlur BlurAmount=\"4\" TintColor=\"#A6202020\" TintSaturation=\"1.3\"/>",
+      "Rim=<LinearGradientBrush MappingMode=\"Absolute\" StartPoint=\"0,0\" EndPoint=\"0,3\"><GradientStop Offset=\"0\" Color=\"#8FFFFFFF\"/><GradientStop Offset=\"1\" Color=\"#33FFFFFF\"/></LinearGradientBrush>"
+    ],
+    "controlStyles": [
+      { "target": "Border#AcrylicBorder", "styles": ["Background:=$Glass", "BorderBrush:=$Rim", "BorderThickness=1", "CornerRadius=28"] },
+      { "target": "Border#AcrylicOverlay", "styles": ["Background=Transparent", "BorderThickness=0", "CornerRadius=0,0,28,28"] },
+      { "target": "Grid", "styles": ["RequestedTheme=2"] }
+    ]
+  },
+  "windows-11-notification-center-styler": {
+    "theme": "",
+    "styleConstants": [
+      "Glass=<WindhawkBlur BlurAmount=\"4\" TintColor=\"#A6202020\" TintSaturation=\"1.3\"/>",
+      "Rim=<LinearGradientBrush MappingMode=\"Absolute\" StartPoint=\"0,0\" EndPoint=\"0,3\"><GradientStop Offset=\"0\" Color=\"#8FFFFFFF\"/><GradientStop Offset=\"1\" Color=\"#33FFFFFF\"/></LinearGradientBrush>"
+    ],
+    "controlStyles": [
+      { "target": "Grid#NotificationCenterGrid, Grid#CalendarCenterGrid, Grid#ControlCenterRegion, Grid#MediaTransportControlsRegion",
+        "styles": ["Background:=$Glass", "BorderBrush:=$Rim", "BorderThickness=1", "CornerRadius=28"] },
+      { "target": "Border#ToastBackgroundBorder, Border#ToastBackgroundBorder2",
+        "styles": ["Background:=$Glass", "BorderBrush:=$Rim", "BorderThickness=1", "CornerRadius=20"] },
+      { "target": "MenuFlyoutPresenter, MenuFlyoutPresenter > Border, Border#JumpListRestyledAcrylic",
+        "styles": ["Background:=$Glass", "BorderBrush:=$Rim", "BorderThickness=1", "CornerRadius=14", "RequestedTheme=2"] },
+      { "target": "ScrollViewer#CalendarControlScrollViewer, Border#CalendarHeaderMinimizedOverlay, Grid#L1Grid > Border, ActionCenter.FocusSessionControl#FocusSessionControl > Grid#FocusGrid",
+        "styles": ["Background:=Transparent", "BorderThickness=0"] },
+      { "target": "ContentPresenter#PageContent, ContentPresenter#PageContent > Grid > Border, QuickActions.ControlCenter.AccessibleWindow#PageWindow > ContentPresenter > Grid#FullScreenPageRoot, QuickActions.ControlCenter.AccessibleWindow#PageWindow > ContentPresenter > Grid#FullScreenPageRoot > ContentPresenter#PageHeader, ScrollViewer#ListContent, ActionCenter.FlexibleToastView#FlexibleNormalToastView, Grid#MediaTransportControlsRoot",
+        "styles": ["Background:=Transparent"] },
+      { "target": "ContentControl#TogglesGroup > ContentPresenter > ControlCenter.PaginatedGridView > Grid, Grid#FooterGrid", "styles": ["BorderThickness=0"] },
+      { "target": "ActionCenter.FlexibleItemView", "styles": ["CornerRadius=16"] },
+      { "target": "Grid", "styles": ["RequestedTheme=2"] }
+    ]
+  }
+}
