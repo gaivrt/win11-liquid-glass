@@ -19,7 +19,9 @@
       { "target": "StackPanel#SystemTrayFrameGrid, Grid#SystemTrayFrameGrid",
         "styles": ["Height=38", "VerticalAlignment=Center", "Margin=8,4,8,0", "Padding=6,0,6,0", "CornerRadius=19", "BorderBrush:=$Rim", "BorderThickness=1", "BackgroundSizing=OuterBorderEdge"] },
       { "target": "Grid#IconPanel@RunningIndicatorStates > Rectangle#RunningIndicator, Taskbar.TaskListLabeledButtonPanel@RunningIndicatorStates > Rectangle#RunningIndicator",
-        "styles": ["Width=5", "Height=5", "RadiusX=2.5", "RadiusY=2.5", "Margin=0,0,0,2", "Fill=#B3FFFFFF", "Width@ActiveRunningIndicator=5", "Fill@ActiveRunningIndicator=#FFFFFFFF", "Width@RequestingAttentionRunningIndicator=16", "Fill@RequestingAttentionRunningIndicator=#FFFFFFFF"] },
+        "styles": ["Width=5", "Height=5", "RadiusX=2.5", "RadiusY=2.5", "Margin=0,0,0,-1", "Fill=#B3FFFFFF", "RenderTransform:=<TranslateTransform/>",
+                   "Width@ActiveRunningIndicator=14", "Height@ActiveRunningIndicator=3", "RadiusX@ActiveRunningIndicator=1.5", "RadiusY@ActiveRunningIndicator=1.5", "Margin@ActiveRunningIndicator=0,0,0,0", "Fill@ActiveRunningIndicator=#FFFFFFFF",
+                   "Width@RequestingAttentionRunningIndicator=10", "Height@RequestingAttentionRunningIndicator=10", "RadiusX@RequestingAttentionRunningIndicator=5", "RadiusY@RequestingAttentionRunningIndicator=5", "Fill@RequestingAttentionRunningIndicator=#FFFF453A", "RenderTransform@RequestingAttentionRunningIndicator:=<TranslateTransform X=\"13\" Y=\"-31\"/>"] },
       { "target": "Grid#IconPanel@CommonStates > Border#BackgroundElement, Taskbar.TaskListLabeledButtonPanel@CommonStates > Border#BackgroundElement",
         "styles": ["Background=Transparent", "BorderBrush=Transparent"] },
       { "target": "Taskbar.TaskListButtonPanel@CommonStates > Grid > Border#BackgroundElement, Taskbar.TaskListButtonPanel@CommonStates > Border#BackgroundElement",
@@ -57,6 +59,9 @@
       { "target": "Border#AppBorder, Border#AccentAppBorder", "styles": ["Background:=$Glass", "BorderBrush:=$Rim", "BorderThickness=1", "CornerRadius=28"] },
       { "target": "Border#LayerBorder, Border#AccentLayerBorder", "styles": ["Visibility=Collapsed"] },
       { "target": "Border#dropshadow", "styles": ["CornerRadius=28"] },
+      { "target": "Border#TaskbarSearchBackground", "styles": ["Background=#4D000000", "BorderBrush=#33FFFFFF", "BorderThickness=1"] },
+      { "target": "StartDocked.SearchBoxToggleButton > Grid > Border#BorderElement, StartMenu.SearchBoxToggleButton > Grid > Border#BorderElement", "styles": ["Background=#4D000000", "BorderBrush=#33FFFFFF", "BorderThickness=1"] },
+      { "target": "StartDocked.SearchBoxToggleButton > Grid > ContentPresenter > TextBlock#PlaceholderText, StartMenu.SearchBoxToggleButton > Grid > ContentPresenter > TextBlock#PlaceholderText", "styles": ["Foreground=#C5FFFFFF"] },
       { "target": "Grid", "styles": ["RequestedTheme=2"] }
     ]
   },
